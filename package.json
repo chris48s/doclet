@@ -32,6 +32,6 @@
     "eslint-plugin-node-core-test": "^0.2.2",
     "eslint-plugin-prettier": "^5.0.0",
     "globals": "^17.14.0",
-    "prettier": "^3.0.0"
+    "prettier": "^3.10.1"
   }
 }
