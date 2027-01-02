@@ -18,7 +18,7 @@
     "prettier:check": "prettier --check \"**/*.{js,cjs,mjs,html,css}\""
   },
   "dependencies": {
-    "acorn": "^8.19.0",
+    "acorn": "^8.19.2",
     "acorn-walk": "^8.3.5",
     "comment-parser": "^1.5.0",
     "marked": "^18.3.0",
