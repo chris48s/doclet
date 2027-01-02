@@ -21,7 +21,7 @@
     "acorn": "^8.19.2",
     "acorn-walk": "^8.3.5",
     "comment-parser": "^1.5.0",
-    "marked": "^18.3.0",
+    "marked": "^18.4.5",
     "water.css": "^2.1.1"
   },
   "devDependencies": {
